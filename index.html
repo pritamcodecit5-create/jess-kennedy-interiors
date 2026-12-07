@@ -1,0 +1,1385 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jess Kennedy Interiors | Residential Interior Design Mornington VIC</title>
+<meta name="description" content="Discover personalised residential interior and exterior design with Jess Kennedy Interiors. From kitchen and bathroom design to renovations and home styling across Mornington and Melbourne, Victoria.">
+<meta name="theme-color" content="#F7F4EE">
+
+<!-- Open Graph -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_AU">
+<meta property="og:site_name" content="Jess Kennedy Interiors">
+<meta property="og:title" content="Jess Kennedy Interiors | Residential Interior Design Mornington VIC">
+<meta property="og:description" content="Personalised residential interior and exterior design across Mornington, the Mornington Peninsula and Melbourne, Victoria.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&h=630&q=80">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Jess Kennedy Interiors | Residential Interior Design Mornington VIC">
+<meta name="twitter:description" content="Personalised residential interior and exterior design across Mornington and Melbourne, Victoria.">
+
+<!-- Structured data: verified business details only (no street address) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "InteriorDesigner",
+  "name": "Jess Kennedy Interiors",
+  "description": "Residential interior and exterior design studio in Mornington, Victoria, offering full-service design and tailored design consultations.",
+  "telephone": "+61 424 364 919",
+  "email": "hello@jesskennedyinteriors.com.au",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Mornington",
+    "addressRegion": "VIC",
+    "addressCountry": "AU"
+  },
+  "areaServed": ["Mornington","Mount Martha","Mount Eliza","Beaumaris","Hawthorn","Carrum","Richmond","Hampton","Shoreham","Merricks"],
+  "sameAs": ["https://www.facebook.com/jesskennedyinteriors"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://images.unsplash.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<script>
+  /* Image safety net: if a photo fails, try its backup, then a known-good image, then show an elegant neutral panel. */
+  var JK_SAFE_IMG = "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1200&q=80";
+  function jkImgFail(img){
+    var step = img.getAttribute("data-step") || "0";
+    if (step === "0" && img.getAttribute("data-fb")) { img.setAttribute("data-step","1"); img.src = img.getAttribute("data-fb"); return; }
+    if (step !== "2" && img.src !== JK_SAFE_IMG) { img.setAttribute("data-step","2"); img.src = JK_SAFE_IMG; return; }
+    img.classList.add("img-failed");
+    if (img.parentElement) img.parentElement.classList.add("media-fallback");
+  }
+</script>
+
+<style>
+:root{
+  --ivory:#F7F4EE;
+  --beige:#E8DFD2;
+  --sand:#D3C2AD;
+  --charcoal:#292824;
+  --olive:#777A65;
+  --olive-dark:#5F6250;
+  --white:#FFFFFF;
+  --ink-soft:#5a5750;
+  --line:rgba(41,40,36,.14);
+  --wa:#25D366;
+  --wa-dark:#128C7E;
+  --serif:"Cormorant Garamond", "Playfair Display", Georgia, serif;
+  --sans:"DM Sans", "Lato", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius:4px;
+  --ease:cubic-bezier(.22,.61,.36,1);
+  --header-h:76px;
+  --gutter:clamp(20px, 5vw, 64px);
+  --maxw:1280px;
+}
+
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:var(--header-h);-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--ivory);color:var(--charcoal);
+  font-family:var(--sans);font-size:16px;line-height:1.7;font-weight:400;
+  overflow-x:hidden;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--olive);outline-offset:3px}
+
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.skip-link{position:absolute;left:16px;top:-60px;z-index:200;background:var(--charcoal);color:var(--ivory);padding:10px 16px;text-decoration:none;border-radius:var(--radius)}
+.skip-link:focus{top:12px}
+
+.container{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 var(--gutter)}
+section{position:relative}
+.section{padding:clamp(80px, 11vw, 150px) 0}
+
+/* Typography */
+h1,h2,h3,h4{font-family:var(--serif);font-weight:500;line-height:1.1;margin:0;letter-spacing:-.005em}
+h1{font-size:clamp(2.75rem, 7vw, 5.75rem);font-weight:400}
+h2{font-size:clamp(2.25rem, 4.6vw, 3.9rem);font-weight:400}
+h3{font-size:clamp(1.45rem, 2.2vw, 1.75rem)}
+p{margin:0 0 1.1em}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:12px;
+  font-size:.74rem;letter-spacing:.26em;text-transform:uppercase;font-weight:500;color:var(--olive);margin-bottom:22px;
+}
+.eyebrow::before{content:"";width:34px;height:1px;background:currentColor}
+.lede{font-size:clamp(1.02rem,1.3vw,1.14rem);color:var(--ink-soft);max-width:56ch}
+em.serif-it{font-style:italic;font-family:var(--serif)}
+
+/* Buttons */
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  padding:16px 30px;min-height:52px;border-radius:999px;
+  font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;
+  text-decoration:none;border:1px solid transparent;cursor:pointer;
+  transition:background .35s var(--ease), color .35s var(--ease), border-color .35s var(--ease), transform .35s var(--ease);
+  text-align:center;
+}
+.btn svg{width:16px;height:16px;transition:transform .35s var(--ease)}
+.btn:hover svg{transform:translateX(4px)}
+.btn-dark{background:var(--charcoal);color:var(--ivory)}
+.btn-dark:hover{background:var(--olive)}
+.btn-light{background:var(--ivory);color:var(--charcoal)}
+.btn-light:hover{background:var(--white)}
+.btn-ghost{border-color:currentColor;color:var(--charcoal);background:transparent}
+.btn-ghost:hover{background:var(--charcoal);color:var(--ivory);border-color:var(--charcoal)}
+.btn-ghost-light{border-color:rgba(255,255,255,.7);color:var(--white);background:transparent}
+.btn-ghost-light:hover{background:var(--white);color:var(--charcoal);border-color:var(--white)}
+.text-link{
+  display:inline-flex;align-items:center;gap:10px;font-size:.76rem;letter-spacing:.18em;text-transform:uppercase;font-weight:500;
+  text-decoration:none;color:var(--charcoal);padding:6px 0;border-bottom:1px solid var(--charcoal);
+  transition:gap .3s var(--ease), color .3s, border-color .3s;
+}
+.text-link:hover{gap:16px;color:var(--olive);border-color:var(--olive)}
+
+/* Media wrapper / fallback */
+.media{position:relative;overflow:hidden;background:var(--beige)}
+.media img{width:100%;height:100%;object-fit:cover}
+.media-fallback{background:
+  linear-gradient(135deg, rgba(255,255,255,.35) 0 1px, transparent 1px 22px) 0 0/22px 22px,
+  linear-gradient(160deg, var(--beige), var(--sand))}
+.img-failed{opacity:0}
+
+/* ========== HEADER ========== */
+.site-header{
+  position:fixed;inset:0 0 auto 0;z-index:100;height:var(--header-h);
+  display:flex;align-items:center;
+  transition:background .45s var(--ease), box-shadow .45s var(--ease), color .45s var(--ease);
+  color:var(--white);
+}
+.site-header.scrolled,.site-header.menu-open{
+  background:rgba(247,244,238,.94);color:var(--charcoal);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  box-shadow:0 1px 0 var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:24px;width:100%}
+.brand{
+  text-decoration:none;display:flex;flex-direction:column;line-height:1;
+  font-family:var(--serif);font-size:1.28rem;letter-spacing:.2em;font-weight:500;white-space:nowrap;
+}
+.brand small{font-family:var(--sans);font-size:.55rem;letter-spacing:.42em;margin-top:6px;opacity:.75;font-weight:400}
+.nav-links{display:none;list-style:none;margin:0;padding:0;gap:clamp(18px,2.2vw,34px)}
+.nav-links a{
+  text-decoration:none;font-size:.74rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;
+  position:relative;padding:6px 0;
+}
+.nav-links a::after{content:"";position:absolute;left:0;bottom:0;height:1px;width:100%;background:currentColor;transform:scaleX(0);transform-origin:right;transition:transform .4s var(--ease)}
+.nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1);transform-origin:left}
+.header-cta{display:none;padding:13px 22px;min-height:44px;font-size:.68rem}
+.site-header:not(.scrolled):not(.menu-open) .header-cta{background:var(--ivory);color:var(--charcoal)}
+.site-header:not(.scrolled):not(.menu-open) .header-cta:hover{background:var(--white)}
+
+.menu-toggle{
+  width:46px;height:46px;border:0;background:transparent;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;
+  margin-right:-10px;
+}
+.menu-toggle .bars{position:relative;width:24px;height:12px}
+.menu-toggle .bars span{position:absolute;left:0;width:100%;height:1.5px;background:currentColor;transition:transform .4s var(--ease), top .4s var(--ease), opacity .3s}
+.menu-toggle .bars span:nth-child(1){top:0}
+.menu-toggle .bars span:nth-child(2){top:10.5px}
+.menu-open .menu-toggle .bars span:nth-child(1){top:5px;transform:rotate(45deg)}
+.menu-open .menu-toggle .bars span:nth-child(2){top:5px;transform:rotate(-45deg)}
+
+.mobile-nav{
+  position:fixed;inset:var(--header-h) 0 0 0;z-index:99;background:var(--ivory);
+  display:flex;flex-direction:column;padding:28px var(--gutter) 40px;overflow-y:auto;
+  opacity:0;visibility:hidden;transform:translateY(-8px);
+  transition:opacity .4s var(--ease), transform .4s var(--ease), visibility 0s linear .4s;
+}
+.mobile-nav.open{opacity:1;visibility:visible;transform:none;transition:opacity .4s var(--ease), transform .4s var(--ease)}
+.mobile-nav ul{list-style:none;margin:0;padding:0}
+.mobile-nav li{border-bottom:1px solid var(--line)}
+.mobile-nav li a{display:flex;justify-content:space-between;align-items:center;padding:18px 0;text-decoration:none;font-family:var(--serif);font-size:1.9rem;color:var(--charcoal)}
+.mobile-nav li a span{font-family:var(--sans);font-size:.7rem;letter-spacing:.2em;color:var(--olive)}
+.mobile-nav .btn{margin-top:32px;width:100%}
+.mobile-nav .mobile-contact{margin-top:28px;font-size:.92rem;color:var(--ink-soft)}
+.mobile-nav .mobile-contact a{text-decoration:none;display:block;padding:4px 0}
+body.nav-locked{overflow:hidden}
+
+@media (min-width:1080px){
+  .nav-links{display:flex}
+  .header-cta{display:inline-flex}
+  .menu-toggle,.mobile-nav{display:none}
+}
+
+/* ========== HERO ========== */
+.hero{
+  position:relative;min-height:100vh;min-height:100svh;display:flex;align-items:flex-end;
+  color:var(--white);overflow:hidden;background:var(--charcoal);
+}
+.hero-media{position:absolute;inset:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;transform:scale(1.08);animation:heroZoom 2.6s var(--ease) forwards}
+.hero-media::after{
+  content:"";position:absolute;inset:0;
+  background:
+    linear-gradient(180deg, rgba(41,40,36,.55) 0%, rgba(41,40,36,.1) 28%, rgba(41,40,36,.25) 55%, rgba(41,40,36,.78) 100%),
+    linear-gradient(90deg, rgba(41,40,36,.45) 0%, rgba(41,40,36,0) 65%);
+}
+@keyframes heroZoom{to{transform:scale(1)}}
+.hero-content{position:relative;z-index:2;padding-top:calc(var(--header-h) + 60px);padding-bottom:clamp(56px,9vh,110px);width:100%}
+.hero .location{
+  display:inline-flex;align-items:center;gap:10px;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;
+  padding:9px 16px;border:1px solid rgba(255,255,255,.4);border-radius:999px;margin-bottom:28px;
+  -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);background:rgba(255,255,255,.06);
+}
+.hero .location svg{width:13px;height:13px}
+.hero h1{max-width:14ch;margin-bottom:26px}
+.hero h1 em{font-style:italic;color:var(--beige)}
+.hero p{max-width:52ch;font-size:clamp(1rem,1.35vw,1.15rem);color:rgba(255,255,255,.88);margin-bottom:38px}
+.hero-ctas{display:flex;flex-wrap:wrap;gap:14px}
+.hero-foot{
+  display:none;position:absolute;z-index:2;right:var(--gutter);bottom:clamp(190px,26vh,260px);
+  font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.75);
+  writing-mode:vertical-rl;align-items:center;gap:14px;text-decoration:none;
+}
+.hero-foot::after{content:"";width:1px;height:60px;background:rgba(255,255,255,.5);animation:scrollLine 2.2s ease-in-out infinite;transform-origin:top}
+@keyframes scrollLine{0%{transform:scaleY(0)}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (min-width:900px){.hero-foot{display:flex}}
+
+.hero-anim{opacity:0;transform:translateY(26px);animation:heroIn 1.1s var(--ease) forwards}
+.hero-anim.d1{animation-delay:.25s}.hero-anim.d2{animation-delay:.45s}.hero-anim.d3{animation-delay:.65s}.hero-anim.d4{animation-delay:.85s}
+@keyframes heroIn{to{opacity:1;transform:none}}
+
+/* ========== MARQUEE ========== */
+.ribbon{
+  background:var(--charcoal);color:var(--beige);overflow:hidden;width:100%;
+  padding:22px 0;border-top:1px solid rgba(255,255,255,.06);
+}
+.ribbon-track{display:flex;width:max-content;animation:marquee 42s linear infinite}
+.ribbon:hover .ribbon-track{animation-play-state:paused}
+.ribbon-group{display:flex;align-items:center;flex-shrink:0}
+.ribbon-item{
+  display:inline-flex;align-items:center;white-space:nowrap;
+  font-family:var(--serif);font-size:clamp(1.15rem,2vw,1.6rem);letter-spacing:.14em;text-transform:uppercase;
+  padding:0 clamp(18px,2.4vw,34px);
+}
+.ribbon-star{color:var(--sand);font-size:.8em;font-family:var(--sans)}
+@keyframes marquee{from{transform:translate3d(0,0,0)}to{transform:translate3d(-50%,0,0)}}
+
+/* ========== ABOUT ========== */
+.about-grid{display:grid;gap:56px;align-items:center}
+.about-media{position:relative;padding-bottom:16%;padding-right:12%}
+.about-media .main{aspect-ratio:4/5;border-radius:var(--radius)}
+.about-media .inset{
+  position:absolute;right:0;bottom:0;width:48%;aspect-ratio:3/4;border:10px solid var(--ivory);border-radius:var(--radius);
+}
+.about-badge{
+  position:absolute;left:-10px;top:8%;background:var(--olive);color:var(--ivory);
+  padding:18px 22px;font-family:var(--serif);font-size:1.15rem;line-height:1.25;font-style:italic;border-radius:var(--radius);max-width:190px;
+}
+.about-copy h2{margin-bottom:28px;max-width:14ch}
+.about-copy p{color:var(--ink-soft);max-width:56ch}
+.about-copy .pull{
+  font-family:var(--serif);font-size:clamp(1.3rem,1.9vw,1.6rem);line-height:1.4;color:var(--charcoal);
+  border-left:1px solid var(--olive);padding-left:22px;margin:30px 0;font-style:italic;
+}
+.about-copy .btn{margin-top:14px}
+@media (min-width:900px){.about-grid{grid-template-columns:1fr 1.05fr;gap:clamp(60px,8vw,120px)}}
+
+/* ========== SERVICES ========== */
+.services{background:var(--white)}
+.section-head{display:grid;gap:22px;margin-bottom:clamp(48px,6vw,80px)}
+.section-head h2{max-width:16ch}
+@media (min-width:900px){.section-head.split{grid-template-columns:1.1fr 1fr;align-items:end}}
+.services-grid{display:grid;gap:22px;grid-template-columns:1fr}
+@media (min-width:620px){.services-grid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1080px){.services-grid{grid-template-columns:repeat(4,1fr);gap:26px}}
+.service-card{
+  display:flex;flex-direction:column;background:var(--ivory);border-radius:var(--radius);overflow:hidden;
+  transition:transform .5s var(--ease), box-shadow .5s var(--ease);
+}
+.service-card:hover{transform:translateY(-6px);box-shadow:0 24px 50px -24px rgba(41,40,36,.35)}
+.service-card .media{aspect-ratio:4/3}
+.service-card .media img{transition:transform 1.1s var(--ease)}
+.service-card:hover .media img{transform:scale(1.06)}
+.service-num{
+  position:absolute;top:14px;left:14px;z-index:1;background:rgba(247,244,238,.92);color:var(--charcoal);
+  font-size:.68rem;letter-spacing:.14em;padding:6px 10px;border-radius:999px;font-weight:500;
+}
+.service-body{padding:26px 24px 28px;display:flex;flex-direction:column;flex:1}
+.service-body h3{margin-bottom:10px}
+.service-body p{color:var(--ink-soft);font-size:.95rem;flex:1}
+.service-body .text-link{align-self:flex-start;margin-top:6px}
+
+/* ========== PROJECTS ========== */
+.projects{background:var(--beige)}
+.gallery{display:grid;gap:18px;grid-template-columns:1fr}
+.gallery figure{margin:0;position:relative;border-radius:var(--radius);overflow:hidden;cursor:default}
+.gallery .media{aspect-ratio:4/5}
+.gallery .wide .media{aspect-ratio:4/5}
+.gallery figure img{transition:transform 1.2s var(--ease)}
+.gallery figure:hover img{transform:scale(1.05)}
+.gallery figcaption{
+  position:absolute;inset:auto 0 0 0;padding:60px 22px 20px;color:var(--white);
+  background:linear-gradient(180deg, transparent, rgba(41,40,36,.72));
+  display:flex;justify-content:space-between;align-items:flex-end;gap:12px;
+}
+.gallery figcaption .label{font-size:.68rem;letter-spacing:.22em;text-transform:uppercase;opacity:.85;display:block;margin-bottom:6px}
+.gallery figcaption .title{font-family:var(--serif);font-size:1.35rem;line-height:1.2}
+.gallery figcaption .arrow{width:40px;height:40px;border-radius:50%;border:1px solid rgba(255,255,255,.6);display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .4s, color .4s}
+.gallery figure:hover .arrow{background:var(--white);color:var(--charcoal)}
+.gallery .arrow svg{width:14px;height:14px}
+@media (min-width:620px){
+  .gallery{grid-template-columns:repeat(2,1fr)}
+  .gallery .media{aspect-ratio:3/4}
+  .gallery .wide{grid-column:span 2}
+  .gallery .wide .media{aspect-ratio:16/9}
+}
+@media (min-width:1000px){
+  .gallery{grid-template-columns:repeat(12,1fr);gap:22px}
+  .gallery figure{grid-column:span 4}
+  .gallery .wide{grid-column:span 8}
+  .gallery .tall{grid-column:span 4}
+  .gallery .wide .media{aspect-ratio:auto;height:100%;min-height:440px}
+  .gallery .tall .media{aspect-ratio:3/4}
+  .gallery .offset{margin-top:-0px}
+}
+.projects-cta{
+  margin-top:clamp(48px,6vw,72px);display:flex;flex-direction:column;align-items:flex-start;gap:20px;
+  padding-top:36px;border-top:1px solid rgba(41,40,36,.18);
+}
+.projects-cta p{font-family:var(--serif);font-size:clamp(1.5rem,2.6vw,2.1rem);margin:0;line-height:1.25;max-width:24ch}
+.projects-note{font-size:.82rem;color:var(--ink-soft);margin-top:18px}
+@media (min-width:900px){.projects-cta{flex-direction:row;justify-content:space-between;align-items:center}}
+
+/* ========== WHY ========== */
+.why-grid{display:grid;gap:56px}
+.why-media{position:relative}
+.why-media .media{aspect-ratio:4/5;border-radius:var(--radius)}
+.why-media .caption-card{
+  position:absolute;left:20px;right:20px;bottom:20px;background:rgba(247,244,238,.95);padding:22px 24px;border-radius:var(--radius);
+  font-family:var(--serif);font-size:1.25rem;line-height:1.35;font-style:italic;
+}
+.why-list{list-style:none;margin:36px 0 0;padding:0}
+.why-list li{display:grid;grid-template-columns:56px 1fr;gap:6px 18px;padding:26px 0;border-top:1px solid var(--line)}
+.why-list li:last-child{border-bottom:1px solid var(--line)}
+.why-list .n{font-family:var(--serif);font-size:1.5rem;color:var(--olive);line-height:1.2}
+.why-list h3{font-size:1.5rem;margin-bottom:6px}
+.why-list p{margin:0;color:var(--ink-soft);font-size:.97rem}
+@media (min-width:960px){
+  .why-grid{grid-template-columns:.95fr 1.05fr;gap:clamp(60px,8vw,120px);align-items:start}
+  .why-media{position:sticky;top:calc(var(--header-h) + 30px)}
+}
+
+/* ========== PROCESS ========== */
+.process{background:var(--charcoal);color:var(--ivory)}
+.process .eyebrow{color:var(--sand)}
+.process .lede{color:rgba(247,244,238,.72)}
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:0;position:relative}
+.timeline li{position:relative;padding:0 0 46px 58px}
+.timeline li::before{content:"";position:absolute;left:17px;top:38px;bottom:0;width:1px;background:rgba(232,223,210,.25)}
+.timeline li:last-child{padding-bottom:0}
+.timeline li:last-child::before{display:none}
+.step-dot{
+  position:absolute;left:0;top:0;width:36px;height:36px;border-radius:50%;border:1px solid var(--sand);
+  display:flex;align-items:center;justify-content:center;font-size:.7rem;letter-spacing:.06em;color:var(--sand);background:var(--charcoal);
+  transition:background .4s, color .4s;
+}
+.timeline li:hover .step-dot{background:var(--sand);color:var(--charcoal)}
+.step-label{font-size:.68rem;letter-spacing:.24em;text-transform:uppercase;color:var(--sand);display:block;margin-bottom:8px}
+.timeline h3{font-size:1.75rem;margin-bottom:10px;color:var(--ivory)}
+.timeline p{color:rgba(247,244,238,.7);margin:0;max-width:34ch}
+@media (min-width:900px){
+  .timeline{grid-template-columns:repeat(4,1fr);gap:36px}
+  .timeline li{padding:64px 0 0 0}
+  .timeline li::before{left:46px;right:-36px;top:18px;bottom:auto;width:auto;height:1px}
+  .timeline li:last-child::before{display:none}
+  .step-dot{top:0}
+}
+.process-cta{margin-top:clamp(56px,7vw,88px);text-align:center}
+
+/* ========== AREAS ========== */
+.areas-wrap{display:grid;gap:48px;align-items:center}
+.area-list{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.area-list li{
+  padding:11px 20px;border:1px solid rgba(41,40,36,.2);border-radius:999px;font-size:.92rem;
+  transition:background .35s, color .35s, border-color .35s;background:var(--white);
+}
+.area-list li:hover{background:var(--olive);color:var(--ivory);border-color:var(--olive)}
+.area-list li.home{background:var(--charcoal);color:var(--ivory);border-color:var(--charcoal)}
+.areas-note{font-size:.85rem;color:var(--ink-soft);margin-top:22px}
+.areas-panel{
+  background:var(--beige);border-radius:var(--radius);padding:clamp(32px,4vw,52px);position:relative;overflow:hidden;
+}
+.areas-panel .big{font-family:var(--serif);font-size:clamp(3rem,6vw,4.6rem);line-height:1;color:var(--olive);font-style:italic}
+.areas-panel p{color:var(--ink-soft)}
+.areas-panel svg.compass{position:absolute;right:-40px;bottom:-40px;width:220px;height:220px;opacity:.12}
+@media (min-width:900px){.areas-wrap{grid-template-columns:1.25fr .9fr;gap:clamp(60px,7vw,100px)}}
+
+/* ========== TESTIMONIALS ========== */
+.testimonials{background:var(--white)}
+.t-grid{display:grid;gap:22px}
+@media (min-width:900px){.t-grid{grid-template-columns:repeat(3,1fr);gap:26px}}
+.t-card{
+  background:var(--ivory);border-radius:var(--radius);padding:clamp(30px,3vw,42px);display:flex;flex-direction:column;
+  transition:transform .5s var(--ease), box-shadow .5s var(--ease);margin:0;
+}
+.t-card:hover{transform:translateY(-4px);box-shadow:0 22px 44px -26px rgba(41,40,36,.35)}
+.t-mark{font-family:var(--serif);font-size:4rem;line-height:.6;color:var(--sand);height:28px;display:block}
+.t-card blockquote,.t-card .t-text{margin:18px 0 26px;font-family:var(--serif);font-size:clamp(1.3rem,1.8vw,1.5rem);line-height:1.4;flex:1}
+.t-card .t-type{display:block;font-family:var(--sans);font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--olive);margin-bottom:-6px;margin-top:16px}
+.t-card figcaption{display:flex;align-items:center;gap:14px;padding-top:20px;border-top:1px solid var(--line)}
+.t-avatar{width:42px;height:42px;border-radius:50%;background:var(--beige);display:flex;align-items:center;justify-content:center;font-family:var(--serif);font-size:1.15rem;color:var(--olive)}
+.t-name{font-weight:500;font-size:.95rem;line-height:1.3}
+.t-src{font-size:.78rem;color:var(--ink-soft)}
+.t-foot{margin-top:30px;font-size:.82rem;color:var(--ink-soft);text-align:center}
+.t-foot a{color:var(--olive)}
+
+/* ========== CONTACT ========== */
+.contact{position:relative;color:var(--ivory);overflow:hidden;background:var(--charcoal)}
+.contact-bg{position:absolute;inset:0}
+.contact-bg img{width:100%;height:100%;object-fit:cover;opacity:.32}
+.contact-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(120deg, rgba(41,40,36,.94) 25%, rgba(41,40,36,.7))}
+.contact .container{position:relative;z-index:1}
+.contact-grid{display:grid;gap:56px}
+.contact .eyebrow{color:var(--sand)}
+.contact h2{margin-bottom:24px;max-width:13ch}
+.contact .lede{color:rgba(247,244,238,.78)}
+.contact-list{list-style:none;padding:0;margin:36px 0 34px;display:grid;gap:4px}
+.contact-list a,.contact-list div{
+  display:flex;align-items:center;gap:16px;text-decoration:none;padding:14px 0;border-bottom:1px solid rgba(247,244,238,.14);
+  transition:color .3s;
+}
+.contact-list a:hover{color:var(--sand)}
+.contact-list .ic{width:42px;height:42px;border-radius:50%;border:1px solid rgba(247,244,238,.3);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.contact-list .ic svg{width:17px;height:17px}
+.contact-list small{display:block;font-size:.66rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sand);line-height:1.4}
+.contact-list span.v{font-size:1.02rem;word-break:break-word}
+.quick-actions{display:flex;flex-wrap:wrap;gap:12px}
+.btn-wa{background:var(--wa);color:#0b3d22}
+.btn-wa:hover{background:#3be07a}
+.btn-call{background:var(--sand);color:var(--charcoal)}
+.btn-call:hover{background:var(--beige)}
+.quick-actions .btn svg{width:18px;height:18px}
+.quick-actions .btn:hover svg{transform:none}
+.social-row{display:flex;gap:12px;margin-top:28px;align-items:center}
+.social-row .lbl{font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;color:var(--sand);margin-right:6px}
+
+.social-icon{
+  width:44px;height:44px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;
+  transition:transform .35s var(--ease), box-shadow .35s var(--ease);
+}
+.social-icon svg{width:20px;height:20px}
+.social-icon:hover{transform:translateY(-3px);box-shadow:0 10px 22px -10px rgba(0,0,0,.5)}
+.social-icon.fb{background:#1877F2;color:#fff}
+.social-icon.wa{background:var(--wa);color:#fff}
+
+.form-card{background:var(--ivory);color:var(--charcoal);border-radius:var(--radius);padding:clamp(28px,4vw,52px)}
+.form-card h3{font-size:clamp(1.7rem,2.4vw,2.1rem);margin-bottom:8px}
+.form-card .form-intro{color:var(--ink-soft);font-size:.93rem;margin-bottom:28px}
+.form-grid{display:grid;gap:18px}
+@media (min-width:620px){.form-grid{grid-template-columns:1fr 1fr}.form-grid .full{grid-column:1 / -1}}
+.field label{display:block;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;font-weight:500;margin-bottom:8px}
+.field label .req{color:#9a4a32}
+.field input,.field select,.field textarea{
+  width:100%;background:var(--white);border:1px solid rgba(41,40,36,.2);border-radius:var(--radius);
+  padding:14px 16px;font-size:16px;line-height:1.4;min-height:52px;
+  transition:border-color .3s, box-shadow .3s;-webkit-appearance:none;appearance:none;
+}
+.field select{
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23292824' stroke-width='1.4'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 16px center;padding-right:42px;cursor:pointer;
+}
+.field textarea{min-height:140px;resize:vertical}
+.field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--olive);box-shadow:0 0 0 3px rgba(119,122,101,.2)}
+.field.invalid input,.field.invalid select,.field.invalid textarea{border-color:#a5462b;box-shadow:0 0 0 3px rgba(165,70,43,.12)}
+.field .err{display:none;color:#a5462b;font-size:.82rem;margin-top:6px}
+.field.invalid .err{display:block}
+.form-foot{margin-top:24px;display:flex;flex-direction:column;gap:14px}
+.form-foot .btn{width:100%}
+.mail-note{display:flex;gap:10px;font-size:.84rem;color:var(--ink-soft);line-height:1.55}
+.mail-note svg{width:18px;height:18px;flex-shrink:0;margin-top:2px;color:var(--olive)}
+.form-status{
+  display:none;margin-top:20px;padding:18px 20px;border-radius:var(--radius);font-size:.92rem;line-height:1.6;
+  background:var(--beige);border-left:3px solid var(--olive);
+}
+.form-status.show{display:block}
+.form-status.error{background:#f6e6e0;border-left-color:#a5462b}
+.form-status strong{display:block;margin-bottom:4px;font-weight:600}
+.form-status .status-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.form-status .mini{
+  font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;font-weight:500;padding:9px 14px;border-radius:999px;
+  border:1px solid var(--charcoal);background:transparent;cursor:pointer;text-decoration:none;
+}
+.form-status .mini:hover{background:var(--charcoal);color:var(--ivory)}
+@media (min-width:960px){.contact-grid{grid-template-columns:.9fr 1.1fr;gap:clamp(60px,7vw,100px);align-items:start}}
+
+/* ========== FOOTER ========== */
+.site-footer{background:#1f1e1b;color:rgba(247,244,238,.75);padding:clamp(64px,8vw,100px) 0 36px;font-size:.93rem}
+.footer-grid{display:grid;gap:44px}
+.footer-brand{font-family:var(--serif);font-size:1.6rem;letter-spacing:.18em;color:var(--ivory);margin-bottom:16px;line-height:1.2}
+.site-footer h4{font-family:var(--sans);font-size:.7rem;letter-spacing:.24em;text-transform:uppercase;color:var(--sand);margin-bottom:18px;font-weight:500}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:8px}
+.site-footer a{text-decoration:none;transition:color .3s}
+.site-footer a:hover{color:var(--ivory)}
+.footer-social{display:flex;gap:10px;margin-top:22px}
+.footer-bottom{
+  margin-top:56px;padding-top:26px;border-top:1px solid rgba(247,244,238,.12);
+  display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;font-size:.82rem;
+}
+.back-top{display:inline-flex;align-items:center;gap:10px;font-size:.7rem;letter-spacing:.2em;text-transform:uppercase}
+.back-top svg{width:14px;height:14px;transition:transform .3s}
+.back-top:hover svg{transform:translateY(-3px)}
+@media (min-width:760px){.footer-grid{grid-template-columns:1.6fr 1fr 1.3fr 1fr}}
+
+/* ========== FLOATING BUTTONS ========== */
+.float-actions{
+  position:fixed;right:18px;bottom:18px;z-index:90;display:flex;flex-direction:column;gap:12px;
+  transition:opacity .35s var(--ease), transform .35s var(--ease), visibility 0s;
+  padding-bottom:env(safe-area-inset-bottom);
+}
+.float-actions.hidden{opacity:0;transform:translateY(16px);visibility:hidden;pointer-events:none;transition:opacity .35s var(--ease), transform .35s var(--ease), visibility 0s linear .35s}
+.fab{
+  width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;text-decoration:none;
+  box-shadow:0 12px 28px -10px rgba(0,0,0,.45);transition:transform .35s var(--ease), box-shadow .35s var(--ease);position:relative;
+}
+.fab svg{width:26px;height:26px}
+.fab:hover{transform:translateY(-3px) scale(1.04);box-shadow:0 18px 32px -12px rgba(0,0,0,.5)}
+.fab.wa{background:var(--wa);color:#fff}
+.fab.call{background:var(--olive);color:var(--ivory)}
+.fab.call svg{width:23px;height:23px}
+.fab .tip{
+  position:absolute;right:68px;top:50%;transform:translate(8px,-50%);white-space:nowrap;background:var(--charcoal);color:var(--ivory);
+  font-size:.72rem;letter-spacing:.08em;padding:7px 12px;border-radius:999px;opacity:0;pointer-events:none;transition:opacity .3s, transform .3s;
+}
+.fab:hover .tip,.fab:focus-visible .tip{opacity:1;transform:translate(0,-50%)}
+.fab.wa::after{
+  content:"";position:absolute;inset:0;border-radius:50%;border:2px solid var(--wa);animation:pulse 2.8s ease-out infinite;
+}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.5);opacity:0}}
+@media (max-width:619px){
+  .fab{width:50px;height:50px}
+  .fab svg{width:23px;height:23px}
+  .float-actions{right:14px;bottom:14px;gap:10px}
+  .fab .tip{display:none}
+}
+
+/* ========== REVEAL ========== */
+.reveal{opacity:0;transform:translateY(34px);transition:opacity 1s var(--ease), transform 1s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+.reveal.d1{transition-delay:.1s}.reveal.d2{transition-delay:.2s}.reveal.d3{transition-delay:.3s}
+.no-js .reveal{opacity:1;transform:none}
+
+/* ========== REDUCED MOTION ========== */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.001ms !important;animation-iteration-count:1 !important;transition-duration:.001ms !important}
+  .hero-anim{opacity:1;transform:none}
+  .hero-media img{transform:none}
+  .reveal{opacity:1;transform:none}
+  .ribbon-track{animation:none !important;width:100%;justify-content:center}
+  .ribbon-group{flex-wrap:wrap;justify-content:center;row-gap:8px}
+  .ribbon-group[aria-hidden="true"]{display:none}
+  .fab.wa::after{display:none}
+}
+</style>
+</head>
+<body class="no-js">
+<a class="skip-link" href="#main">Skip to content</a>
+
+<!-- ================= HEADER ================= -->
+<header class="site-header" id="siteHeader">
+  <div class="container header-inner">
+    <a href="#home" class="brand" aria-label="Jess Kennedy Interiors, back to top">
+      JESS KENNEDY
+      <small>INTERIORS</small>
+    </a>
+    <nav aria-label="Primary">
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#projects">Our Projects</a></li>
+        <li><a href="#process">Our Process</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <a href="#contact" class="btn btn-dark header-cta" data-project="Design Consultation">Book a Design Consultation</a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav">
+      <span class="bars" aria-hidden="true"><span></span><span></span></span>
+    </button>
+  </div>
+</header>
+
+<div class="mobile-nav" id="mobileNav" aria-label="Mobile">
+  <ul>
+    <li><a href="#home">Home <span>01</span></a></li>
+    <li><a href="#about">About <span>02</span></a></li>
+    <li><a href="#services">Services <span>03</span></a></li>
+    <li><a href="#projects">Our Projects <span>04</span></a></li>
+    <li><a href="#process">Our Process <span>05</span></a></li>
+    <li><a href="#contact">Contact <span>06</span></a></li>
+  </ul>
+  <a href="#contact" class="btn btn-dark" data-project="Design Consultation">Book a Design Consultation</a>
+  <div class="mobile-contact">
+    <a href="tel:+61424364919">+61 424 364 919</a>
+    <a href="mailto:hello@jesskennedyinteriors.com.au">hello@jesskennedyinteriors.com.au</a>
+  </div>
+</div>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home" aria-labelledby="hero-title">
+  <div class="hero-media media">
+    <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=2000&q=80"
+         data-fb="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=2000&q=80"
+         onerror="jkImgFail(this)"
+         alt="Light-filled residential living room with warm neutral furnishings, natural textures and soft daylight"
+         fetchpriority="high">
+  </div>
+  <div class="container hero-content">
+    <span class="location hero-anim d1">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+      Mornington &amp; Melbourne, Victoria
+    </span>
+    <h1 id="hero-title" class="hero-anim d2">Beautiful Spaces. <em>Thoughtfully Designed</em> Around You.</h1>
+    <p class="hero-anim d3">From new builds and renovations to thoughtful home updates, Jess Kennedy Interiors brings creativity, experience and a personal touch to every space.</p>
+    <div class="hero-ctas hero-anim d4">
+      <a href="#contact" class="btn btn-light">Let's Discuss Your Project
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+      <a href="#projects" class="btn btn-ghost-light">Explore Our Work</a>
+    </div>
+  </div>
+  <a href="#about" class="hero-foot" aria-label="Scroll to About section">Scroll</a>
+</section>
+
+<!-- ================= MARQUEE ================= -->
+<div class="ribbon" role="region" aria-label="Our design services">
+  <div class="ribbon-track">
+    <div class="ribbon-group">
+      <span class="ribbon-item">Interior Design</span><span class="ribbon-star" aria-hidden="true">✦</span>
+      <span class="ribbon-item">Kitchen Design</span><span class="ribbon-star" aria-hidden="true">✦</span>
+      <span class="ribbon-item">Bathroom Design</span><span class="ribbon-star" aria-hidden="true">✦</span>
+      <span class="ribbon-item">Colour Consultation</span><span class="ribbon-star" aria-hidden="true">✦</span>
+      <span class="ribbon-item">Material Selection</span><span class="ribbon-star" aria-hidden="true">✦</span>
+      <span class="ribbon-item">Home Renovations</span><span class="ribbon-star" aria-hidden="true">✦</span>
+      <span class="ribbon-item">Exterior Design</span><span class="ribbon-star" aria-hidden="true">✦</span>
+      <span class="ribbon-item">Bespoke Design</span><span class="ribbon-star" aria-hidden="true">✦</span>
+    </div>
+    <div class="ribbon-group" aria-hidden="true">
+      <span class="ribbon-item">Interior Design</span><span class="ribbon-star">✦</span>
+      <span class="ribbon-item">Kitchen Design</span><span class="ribbon-star">✦</span>
+      <span class="ribbon-item">Bathroom Design</span><span class="ribbon-star">✦</span>
+      <span class="ribbon-item">Colour Consultation</span><span class="ribbon-star">✦</span>
+      <span class="ribbon-item">Material Selection</span><span class="ribbon-star">✦</span>
+      <span class="ribbon-item">Home Renovations</span><span class="ribbon-star">✦</span>
+      <span class="ribbon-item">Exterior Design</span><span class="ribbon-star">✦</span>
+      <span class="ribbon-item">Bespoke Design</span><span class="ribbon-star">✦</span>
+    </div>
+  </div>
+</div>
+
+<!-- ================= ABOUT ================= -->
+<section class="section" id="about" aria-labelledby="about-title">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <div class="media main">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1100&q=80"
+             data-fb="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1100&q=80"
+             onerror="jkImgFail(this)"
+             alt="Calm residential living space with layered neutral textiles and natural timber">
+      </div>
+      <div class="media inset">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1615873968403-89e068629265?auto=format&fit=crop&w=700&q=80"
+             data-fb="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=700&q=80"
+             onerror="jkImgFail(this)"
+             alt="Close-up of a styled interior detail with soft furnishings and natural materials">
+      </div>
+      <div class="about-badge">Personal, collaborative &amp; considered design</div>
+    </div>
+    <div class="about-copy">
+      <span class="eyebrow reveal">About the Studio</span>
+      <h2 id="about-title" class="reveal d1">Designing Homes That Feel <em class="serif-it">Like You.</em></h2>
+      <p class="reveal d1">At Jess Kennedy Interiors, we believe great design is about creating spaces that are not only beautiful but also functional and personal.</p>
+      <p class="reveal d2">As experienced home renovators and designers, we understand the excitement and challenges involved in building, renovating or updating a home.</p>
+      <p class="pull reveal d2">Our collaborative approach ensures that every project reflects your individual style, practical needs and budget.</p>
+      <p class="reveal d3">Whether you need guidance on one room or support throughout an entire renovation, we tailor our services to suit your vision.</p>
+      <a href="#why" class="btn btn-ghost reveal d3">Get to Know Us
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICES ================= -->
+<section class="section services" id="services" aria-labelledby="services-title">
+  <div class="container">
+    <div class="section-head split">
+      <div>
+        <span class="eyebrow reveal">Our Services</span>
+        <h2 id="services-title" class="reveal d1">Thoughtful Design. <em class="serif-it">Every Detail Matters.</em></h2>
+      </div>
+      <p class="lede reveal d2">From the first design consultation to the final finishing touches, we offer tailored design services to bring your vision to life.</p>
+    </div>
+
+    <div class="services-grid">
+      <article class="service-card reveal">
+        <div class="media"><span class="service-num">01</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=75"
+               data-fb="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=800&q=75"
+               onerror="jkImgFail(this)" alt="Elegant residential interior with a neutral sofa, timber accents and soft lighting">
+        </div>
+        <div class="service-body">
+          <h3>Interior Design</h3>
+          <p>Thoughtfully designed interiors that balance beauty, comfort and functionality.</p>
+          <a href="#contact" class="text-link" data-project="Interior Design">Discuss This Service <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal d1">
+        <div class="media"><span class="service-num">02</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=75"
+               data-fb="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=75"
+               onerror="jkImgFail(this)" alt="Contemporary home exterior with clean architectural lines and landscaped surrounds">
+        </div>
+        <div class="service-body">
+          <h3>Exterior Design</h3>
+          <p>Create welcoming exterior spaces that complement the character of your home.</p>
+          <a href="#contact" class="text-link" data-project="Exterior Design">Discuss This Service <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal d2">
+        <div class="media"><span class="service-num">03</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=800&q=75"
+               data-fb="https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?auto=format&fit=crop&w=800&q=75"
+               onerror="jkImgFail(this)" alt="Bright residential kitchen with stone benchtops and elegant cabinetry">
+        </div>
+        <div class="service-body">
+          <h3>Kitchen Design</h3>
+          <p>Functional, elegant kitchen spaces designed around your lifestyle.</p>
+          <a href="#contact" class="text-link" data-project="Kitchen Design">Discuss This Service <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal d3">
+        <div class="media"><span class="service-num">04</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?auto=format&fit=crop&w=800&q=75"
+               data-fb="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=800&q=75"
+               onerror="jkImgFail(this)" alt="Serene bathroom with a freestanding bath, considered finishes and natural light">
+        </div>
+        <div class="service-body">
+          <h3>Bathroom Design</h3>
+          <p>Beautiful bathroom concepts with carefully selected finishes, materials and fixtures.</p>
+          <a href="#contact" class="text-link" data-project="Bathroom Design">Discuss This Service <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal">
+        <div class="media"><span class="service-num">05</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=800&q=75"
+               data-fb="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=800&q=75"
+               onerror="jkImgFail(this)" alt="Harmonious living room colour palette with warm walls and complementary furnishings">
+        </div>
+        <div class="service-body">
+          <h3>Colour Consultation</h3>
+          <p>Expert colour advice to create harmony and character throughout your home.</p>
+          <a href="#contact" class="text-link" data-project="Design Consultation">Discuss This Service <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal d1">
+        <div class="media"><span class="service-num">06</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1600607687644-c7171b42498f?auto=format&fit=crop&w=800&q=75"
+               data-fb="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=800&q=75"
+               onerror="jkImgFail(this)" alt="Interior featuring natural stone, timber flooring and refined material finishes">
+        </div>
+        <div class="service-body">
+          <h3>Material &amp; Finish Selection</h3>
+          <p>Assistance choosing tiles, stone, flooring, finishes and other design elements.</p>
+          <a href="#contact" class="text-link" data-project="Design Consultation">Discuss This Service <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal d2">
+        <div class="media"><span class="service-num">07</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=800&q=75"
+               data-fb="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=800&q=75"
+               onerror="jkImgFail(this)" alt="Curated furniture and soft furnishings styled in a contemporary home">
+        </div>
+        <div class="service-body">
+          <h3>Furniture &amp; Styling Selection</h3>
+          <p>Curated furniture, artwork, curtains and blinds to complete your space.</p>
+          <a href="#contact" class="text-link" data-project="Interior Design">Discuss This Service <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+
+      <article class="service-card reveal d3">
+        <div class="media"><span class="service-num">08</span>
+          <img loading="lazy" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=800&q=75"
+               data-fb="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=800&q=75"
+               onerror="jkImgFail(this)" alt="Open-plan home interior representing a whole-of-home design consultation">
+        </div>
+        <div class="service-body">
+          <h3>Design Consultation</h3>
+          <p>Personalised professional guidance for specific rooms, renovation plans or complete home projects.</p>
+          <a href="#contact" class="text-link" data-project="Design Consultation">Book a Consultation <span aria-hidden="true">→</span></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section class="section projects" id="projects" aria-labelledby="projects-title">
+  <div class="container">
+    <div class="section-head split">
+      <div>
+        <span class="eyebrow reveal">Featured Work</span>
+        <h2 id="projects-title" class="reveal d1">A Glimpse Into <em class="serif-it">Our Work.</em></h2>
+      </div>
+      <p class="lede reveal d2">Every home has its own story. Explore some of the details, materials and creative ideas that make our projects unique.</p>
+    </div>
+
+    <div class="gallery">
+      <figure class="wide reveal">
+        <div class="media">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=80"
+               data-fb="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1400&q=80"
+               onerror="jkImgFail(this)" alt="Luxury residential living room with warm neutral palette and sculptural furniture">
+        </div>
+        <figcaption><div><span class="label">Residential Interiors</span><span class="title">Living spaces with warmth &amp; texture</span></div>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M9 7h8v8"/></svg></span></figcaption>
+      </figure>
+      <figure class="tall reveal d1">
+        <div class="media">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1620626011761-996317b8d101?auto=format&fit=crop&w=900&q=80"
+               data-fb="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=900&q=80"
+               onerror="jkImgFail(this)" alt="Custom bathroom vanity with stone surfaces and refined tapware">
+        </div>
+        <figcaption><div><span class="label">Kitchen &amp; Bathroom Design</span><span class="title">Custom vanity detailing</span></div>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M9 7h8v8"/></svg></span></figcaption>
+      </figure>
+      <figure class="reveal">
+        <div class="media">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=900&q=80"
+               data-fb="https://images.unsplash.com/photo-1556228453-efd6c1ff04f6?auto=format&fit=crop&w=900&q=80"
+               onerror="jkImgFail(this)" alt="Elegant kitchen with marble-look benchtops and integrated cabinetry">
+        </div>
+        <figcaption><div><span class="label">Kitchen &amp; Bathroom Design</span><span class="title">Elegant everyday kitchens</span></div>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M9 7h8v8"/></svg></span></figcaption>
+      </figure>
+      <figure class="reveal d1">
+        <div class="media">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1617806118233-18e1de247200?auto=format&fit=crop&w=900&q=80"
+               data-fb="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80"
+               onerror="jkImgFail(this)" alt="Natural stone and marble finishes paired with soft neutral tones">
+        </div>
+        <figcaption><div><span class="label">Material &amp; Finish Selection</span><span class="title">Stone, marble &amp; natural finishes</span></div>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M9 7h8v8"/></svg></span></figcaption>
+      </figure>
+      <figure class="reveal d2">
+        <div class="media">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=80"
+               data-fb="https://images.unsplash.com/photo-1615529182904-14819c35db37?auto=format&fit=crop&w=900&q=80"
+               onerror="jkImgFail(this)" alt="Bespoke furniture and decorative elements styled in a sophisticated interior">
+        </div>
+        <figcaption><div><span class="label">Bespoke Design</span><span class="title">Bespoke furniture &amp; decor</span></div>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M9 7h8v8"/></svg></span></figcaption>
+      </figure>
+      <figure class="wide reveal">
+        <div class="media">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1400&q=80"
+               data-fb="https://images.unsplash.com/photo-1595526114035-0d45ed16cfbf?auto=format&fit=crop&w=1400&q=80"
+               onerror="jkImgFail(this)" alt="Sophisticated residential bedroom with layered linen and calm natural light">
+        </div>
+        <figcaption><div><span class="label">Residential Interiors</span><span class="title">Calm, considered retreats</span></div>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M9 7h8v8"/></svg></span></figcaption>
+      </figure>
+      <figure class="tall reveal d1">
+        <div class="media">
+          <img loading="lazy" src="https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=900&q=80"
+               data-fb="https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=80"
+               onerror="jkImgFail(this)" alt="Light, airy kitchen and dining space with natural textures">
+        </div>
+        <figcaption><div><span class="label">Residential Interiors</span><span class="title">Light-filled open living</span></div>
+          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M7 17L17 7M9 7h8v8"/></svg></span></figcaption>
+      </figure>
+    </div>
+
+    <p class="projects-note">Imagery is representative of the style and design categories we work across.</p>
+
+    <div class="projects-cta reveal">
+      <p>Have a project in mind? <em class="serif-it">Let's talk.</em></p>
+      <a href="#contact" class="btn btn-dark">Have a Project in Mind? Let's Talk
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WHY ================= -->
+<section class="section" id="why" aria-labelledby="why-title">
+  <div class="container why-grid">
+    <div class="why-media reveal">
+      <div class="media">
+        <img loading="lazy" src="https://images.unsplash.com/photo-1600210491892-03d54c0aaf87?auto=format&fit=crop&w=1100&q=80"
+             data-fb="https://images.unsplash.com/photo-1631679706909-1844bbd07221?auto=format&fit=crop&w=1100&q=80"
+             onerror="jkImgFail(this)" alt="Sophisticated residential interior blending comfort, function and refined materials">
+      </div>
+      <div class="caption-card">"A beautiful home should also work effortlessly for everyday living."</div>
+    </div>
+    <div>
+      <span class="eyebrow reveal">Why Jess Kennedy Interiors</span>
+      <h2 id="why-title" class="reveal d1">A Personal Approach to <em class="serif-it">Every Project.</em></h2>
+      <ol class="why-list">
+        <li class="reveal"><span class="n">01</span><div><h3>Experienced Perspective</h3><p>Our experience in home renovation and design helps us understand both aesthetics and practical requirements.</p></div></li>
+        <li class="reveal"><span class="n">02</span><div><h3>Designed Around You</h3><p>Every project is tailored to your lifestyle, preferences and individual requirements.</p></div></li>
+        <li class="reveal"><span class="n">03</span><div><h3>Beauty Meets Functionality</h3><p>We believe a beautiful home should also work effortlessly for everyday living.</p></div></li>
+        <li class="reveal"><span class="n">04</span><div><h3>Flexible Design Solutions</h3><p>From individual consultations to full-service design, choose the level of support you need.</p></div></li>
+        <li class="reveal"><span class="n">05</span><div><h3>Budget-Conscious Thinking</h3><p>We work with your requirements and budget to create thoughtful design solutions.</p></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROCESS ================= -->
+<section class="section process" id="process" aria-labelledby="process-title">
+  <div class="container">
+    <div class="section-head split">
+      <div>
+        <span class="eyebrow reveal">Our Design Process</span>
+        <h2 id="process-title" class="reveal d1">From First Ideas to <em class="serif-it">Beautiful Spaces.</em></h2>
+      </div>
+      <p class="lede reveal d2">A clear, collaborative journey — so you always know what comes next and feel confident in every decision.</p>
+    </div>
+    <ol class="timeline">
+      <li class="reveal"><span class="step-dot">01</span><span class="step-label">Step 01</span><h3>Initial Consultation</h3><p>We discuss your ideas, lifestyle, requirements and project goals.</p></li>
+      <li class="reveal d1"><span class="step-dot">02</span><span class="step-label">Step 02</span><h3>Design Direction</h3><p>We explore concepts, styles, colours and materials that suit your vision.</p></li>
+      <li class="reveal d2"><span class="step-dot">03</span><span class="step-label">Step 03</span><h3>Selections &amp; Planning</h3><p>We assist with selecting finishes, furniture, fixtures and design details.</p></li>
+      <li class="reveal d3"><span class="step-dot">04</span><span class="step-label">Step 04</span><h3>Bringing It Together</h3><p>We help guide the design journey towards a beautiful and functional result.</p></li>
+    </ol>
+    <div class="process-cta reveal">
+      <a href="#contact" class="btn btn-light" data-project="Design Consultation">Start With a Consultation
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVICE AREAS ================= -->
+<section class="section" id="areas" aria-labelledby="areas-title">
+  <div class="container areas-wrap">
+    <div>
+      <span class="eyebrow reveal">Service Areas</span>
+      <h2 id="areas-title" class="reveal d1">Proudly Servicing Melbourne &amp; <em class="serif-it">The Mornington Peninsula.</em></h2>
+      <p class="lede reveal d2" style="margin-top:24px">Providing residential interior and exterior design services across Mornington, the Mornington Peninsula and selected Melbourne suburbs.</p>
+      <ul class="area-list reveal d2" aria-label="Suburbs we service">
+        <li class="home">Mornington</li>
+        <li>Mount Martha</li>
+        <li>Mount Eliza</li>
+        <li>Shoreham</li>
+        <li>Merricks</li>
+        <li>Beaumaris</li>
+        <li>Hampton</li>
+        <li>Carrum</li>
+        <li>Hawthorn</li>
+        <li>Richmond</li>
+      </ul>
+      <p class="areas-note reveal d3">Studio based in Mornington. Not sure if we cover your area? Just ask — we're happy to chat.</p>
+    </div>
+    <aside class="areas-panel reveal d1" aria-label="Find us">
+      <span class="big">Mornington</span>
+      <p style="margin-top:14px">Victoria, Australia</p>
+      <p>Working with homeowners on new builds, renovations, extensions and interior updates across the Peninsula and Melbourne.</p>
+      <a class="text-link" href="https://www.google.com/maps/place/Jess+Kennedy+Interiors/" target="_blank" rel="noopener">View on Google Maps <span aria-hidden="true">↗</span></a>
+      <svg class="compass" viewBox="0 0 100 100" fill="none" stroke="#292824" stroke-width="1" aria-hidden="true"><circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="30"/><path d="M50 4v92M4 50h92M50 20l8 30-8 30-8-30z"/></svg>
+    </aside>
+  </div>
+</section>
+
+<!-- ================= TESTIMONIALS ================= -->
+<section class="section testimonials" id="testimonials" aria-labelledby="t-title">
+  <div class="container">
+    <div class="section-head" style="text-align:center;justify-items:center">
+      <span class="eyebrow reveal">Client Feedback</span>
+      <h2 id="t-title" class="reveal d1">Kind Words From <em class="serif-it">Our Clients.</em></h2>
+    </div>
+    <div class="t-grid">
+      <figure class="t-card reveal">
+        <span class="t-mark" aria-hidden="true">“</span>
+        <span class="t-type">Review summary</span>
+        <p class="t-text">Felt comfortable throughout every stage of their home extension, and appreciated how well Jess understood their brief and guided them along the way.</p>
+        <figcaption><span class="t-avatar" aria-hidden="true">S</span><div><div class="t-name">Sarah Stephens</div><div class="t-src">Home extension client</div></div></figcaption>
+      </figure>
+      <figure class="t-card reveal d1">
+        <span class="t-mark" aria-hidden="true">“</span>
+        <span class="t-type">Client review</span>
+        <blockquote><p style="margin:0">Very talented.</p></blockquote>
+        <figcaption><span class="t-avatar" aria-hidden="true">N</span><div><div class="t-name">Neal N</div><div class="t-src">Client review</div></div></figcaption>
+      </figure>
+      <figure class="t-card reveal d2">
+        <span class="t-mark" aria-hidden="true">“</span>
+        <span class="t-type">Review summary</span>
+        <p class="t-text">Praised Jess's attention to detail, her generous contribution to the project and her ability to transform spaces.</p>
+        <figcaption><span class="t-avatar" aria-hidden="true">R</span><div><div class="t-name">Rebecca Zosel</div><div class="t-src">Client review</div></div></figcaption>
+      </figure>
+    </div>
+    <p class="t-foot">Reviews marked "summary" are paraphrased from genuine client reviews. <a href="https://www.google.com/maps/place/Jess+Kennedy+Interiors/" target="_blank" rel="noopener">Read reviews on Google</a>.</p>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+  <div class="contact-bg media">
+    <img loading="lazy" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1800&q=70"
+         data-fb="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=70"
+         onerror="jkImgFail(this)" alt="" role="presentation">
+  </div>
+  <div class="container contact-grid">
+    <div>
+      <span class="eyebrow reveal">Start Your Project</span>
+      <h2 id="contact-title" class="reveal d1">Ready to Create a Home <em class="serif-it">You Love?</em></h2>
+      <p class="lede reveal d2">Whether you're planning a new build, renovating your home or simply looking for fresh design inspiration, we'd love to hear about your project.</p>
+
+      <ul class="contact-list reveal d2">
+        <li><a href="tel:+61424364919"><span class="ic"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg></span><span><small>Phone</small><span class="v">+61 424 364 919</span></span></a></li>
+        <li><a href="mailto:hello@jesskennedyinteriors.com.au"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="1.5"/><path d="M3.5 6l8.5 7 8.5-7"/></svg></span><span><small>Email</small><span class="v">hello@jesskennedyinteriors.com.au</span></span></a></li>
+        <li><div><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg></span><span><small>Location</small><span class="v">Mornington, Victoria, Australia</span></span></div></li>
+      </ul>
+
+      <div class="quick-actions reveal d3">
+        <a class="btn btn-wa" href="https://wa.me/61424364919?text=Hello%20Jess%2C%20I%20came%20across%20your%20website%20and%20would%20love%20to%20discuss%20an%20interior%20design%20project.%20Could%20you%20please%20share%20some%20more%20information%3F" target="_blank" rel="noopener" aria-label="Chat with Jess Kennedy Interiors on WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          WhatsApp Us
+        </a>
+        <a class="btn btn-call" href="tel:+61424364919" aria-label="Call Jess Kennedy Interiors on +61 424 364 919">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+          Call Now
+        </a>
+      </div>
+
+      <div class="social-row reveal d3">
+        <span class="lbl">Follow</span>
+        <a class="social-icon fb" href="https://www.facebook.com/jesskennedyinteriors" target="_blank" rel="noopener" aria-label="Jess Kennedy Interiors on Facebook">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        </a>
+        <a class="social-icon wa" href="https://wa.me/61424364919" target="_blank" rel="noopener" aria-label="Message Jess Kennedy Interiors on WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="form-card reveal d1">
+      <h3>Tell us about your project</h3>
+      <p class="form-intro">Fields marked <span style="color:#9a4a32">*</span> are required.</p>
+      <form id="enquiryForm" novalidate>
+        <div class="form-grid">
+          <div class="field">
+            <label for="fName">Full Name <span class="req" aria-hidden="true">*</span></label>
+            <input id="fName" name="name" type="text" autocomplete="name" required aria-describedby="fName-err">
+            <span class="err" id="fName-err">Please enter your full name.</span>
+          </div>
+          <div class="field">
+            <label for="fEmail">Email Address <span class="req" aria-hidden="true">*</span></label>
+            <input id="fEmail" name="email" type="email" autocomplete="email" inputmode="email" required aria-describedby="fEmail-err">
+            <span class="err" id="fEmail-err">Please enter a valid email address.</span>
+          </div>
+          <div class="field">
+            <label for="fPhone">Phone Number <span class="req" aria-hidden="true">*</span></label>
+            <input id="fPhone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required aria-describedby="fPhone-err" placeholder="e.g. 0412 345 678">
+            <span class="err" id="fPhone-err">Please enter a valid phone number.</span>
+          </div>
+          <div class="field">
+            <label for="fType">What Type of Project Are You Planning? <span class="req" aria-hidden="true">*</span></label>
+            <select id="fType" name="type" required aria-describedby="fType-err">
+              <option value="">Select a project type</option>
+              <option>New Home</option>
+              <option>Home Renovation</option>
+              <option>Home Extension</option>
+              <option>Kitchen Design</option>
+              <option>Bathroom Design</option>
+              <option>Interior Design</option>
+              <option>Exterior Design</option>
+              <option>Design Consultation</option>
+              <option>Other</option>
+            </select>
+            <span class="err" id="fType-err">Please choose a project type.</span>
+          </div>
+          <div class="field full">
+            <label for="fDetails">Your Project Details <span class="req" aria-hidden="true">*</span></label>
+            <textarea id="fDetails" name="details" required aria-describedby="fDetails-err" placeholder="Tell us about your home, the spaces involved, your timeline and any ideas you have so far."></textarea>
+            <span class="err" id="fDetails-err">Please share a few details about your project (at least 10 characters).</span>
+          </div>
+        </div>
+        <div class="form-foot">
+          <button type="submit" class="btn btn-dark">Send My Enquiry
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </button>
+          <p class="mail-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg>
+            <span>When you click <strong>Send My Enquiry</strong>, your email app will open with your details pre-filled and addressed to hello@jesskennedyinteriors.com.au. Your enquiry is only sent once you press send in your email app.</span>
+          </p>
+        </div>
+        <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">JESS KENNEDY<br>INTERIORS</div>
+        <p style="max-width:36ch">Thoughtful residential interior and exterior design for homes across Mornington and Melbourne, Victoria.</p>
+        <div class="footer-social">
+          <a class="social-icon fb" href="https://www.facebook.com/jesskennedyinteriors" target="_blank" rel="noopener" aria-label="Jess Kennedy Interiors on Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          </a>
+          <a class="social-icon wa" href="https://wa.me/61424364919" target="_blank" rel="noopener" aria-label="Message Jess Kennedy Interiors on WhatsApp">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:+61424364919">+61 424 364 919</a></li>
+          <li><a href="mailto:hello@jesskennedyinteriors.com.au" style="word-break:break-word">hello@jesskennedyinteriors.com.au</a></li>
+          <li>Mornington, VIC, Australia</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get Started</h4>
+        <ul>
+          <li><a href="#contact" data-project="Design Consultation">Book a Consultation</a></li>
+          <li><a href="https://wa.me/61424364919" target="_blank" rel="noopener">WhatsApp Us</a></li>
+          <li><a href="https://www.google.com/maps/place/Jess+Kennedy+Interiors/" target="_blank" rel="noopener">Find Us on Google Maps</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Jess Kennedy Interiors. All Rights Reserved.</span>
+      <a href="#home" class="back-top">Back to Top
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+      </a>
+    </div>
+  </div>
+</footer>
+
+<!-- ================= FLOATING BUTTONS ================= -->
+<div class="float-actions" id="floatActions">
+  <a class="fab wa" href="https://wa.me/61424364919?text=Hello%20Jess%2C%20I%20came%20across%20your%20website%20and%20would%20love%20to%20discuss%20an%20interior%20design%20project.%20Could%20you%20please%20share%20some%20more%20information%3F" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <span class="tip">Chat on WhatsApp</span>
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  </a>
+  <a class="fab call" href="tel:+61424364919" aria-label="Call +61 424 364 919">
+    <span class="tip">Call +61 424 364 919</span>
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+  </a>
+</div>
+
+<script>
+(function(){
+  "use strict";
+  document.body.classList.remove("no-js");
+
+  var header = document.getElementById("siteHeader");
+  var toggle = document.getElementById("menuToggle");
+  var mobileNav = document.getElementById("mobileNav");
+  var floatActions = document.getElementById("floatActions");
+
+  /* ---- Sticky header background ---- */
+  function onScroll(){
+    header.classList.toggle("scrolled", window.scrollY > 40);
+  }
+  onScroll();
+  window.addEventListener("scroll", onScroll, {passive:true});
+
+  /* ---- Mobile menu ---- */
+  function setMenu(open){
+    mobileNav.classList.toggle("open", open);
+    header.classList.toggle("menu-open", open);
+    document.body.classList.toggle("nav-locked", open);
+    toggle.setAttribute("aria-expanded", open ? "true" : "false");
+    toggle.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    floatActions.classList.toggle("hidden", open || floatHiddenByForm);
+  }
+  toggle.addEventListener("click", function(){ setMenu(!mobileNav.classList.contains("open")); });
+  mobileNav.querySelectorAll("a").forEach(function(a){
+    a.addEventListener("click", function(){ setMenu(false); });
+  });
+  document.addEventListener("keydown", function(e){
+    if (e.key === "Escape" && mobileNav.classList.contains("open")) { setMenu(false); toggle.focus(); }
+  });
+  window.addEventListener("resize", function(){
+    if (window.innerWidth >= 1080 && mobileNav.classList.contains("open")) setMenu(false);
+  });
+
+  /* ---- CTA links pre-select a project type ---- */
+  var typeSelect = document.getElementById("fType");
+  document.querySelectorAll("[data-project]").forEach(function(el){
+    el.addEventListener("click", function(){
+      var val = el.getAttribute("data-project");
+      for (var i=0;i<typeSelect.options.length;i++){
+        if (typeSelect.options[i].text === val){ typeSelect.selectedIndex = i; break; }
+      }
+    });
+  });
+
+  /* ---- Active nav link ---- */
+  var navLinks = document.querySelectorAll(".nav-links a");
+  var sectionIds = ["home","about","services","projects","process","contact"];
+  if ("IntersectionObserver" in window){
+    var navObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting){
+          var id = entry.target.id;
+          navLinks.forEach(function(l){ l.classList.toggle("active", l.getAttribute("href") === "#" + id); });
+        }
+      });
+    }, {rootMargin:"-45% 0px -50% 0px"});
+    sectionIds.forEach(function(id){ var s = document.getElementById(id); if (s) navObs.observe(s); });
+  }
+
+  /* ---- Reveal on scroll ---- */
+  var reveals = document.querySelectorAll(".reveal");
+  var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  if (!("IntersectionObserver" in window) || reduceMotion){
+    reveals.forEach(function(el){ el.classList.add("in"); });
+  } else {
+    var revObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting){ entry.target.classList.add("in"); revObs.unobserve(entry.target); }
+      });
+    }, {threshold:0.12, rootMargin:"0px 0px -40px 0px"});
+    reveals.forEach(function(el){ revObs.observe(el); });
+  }
+
+  /* ---- Keep floating buttons off the form controls on small screens ---- */
+  var floatHiddenByForm = false;
+  var formCard = document.querySelector(".form-card");
+  if ("IntersectionObserver" in window && formCard){
+    var fabObs = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        floatHiddenByForm = entry.isIntersecting && window.innerWidth < 900;
+        floatActions.classList.toggle("hidden", floatHiddenByForm || mobileNav.classList.contains("open"));
+      });
+    }, {threshold:0.05});
+    fabObs.observe(formCard);
+  }
+
+  /* ---- Enquiry form: validation + mailto workflow ---- */
+  var form = document.getElementById("enquiryForm");
+  var statusBox = document.getElementById("formStatus");
+  var EMAIL_TO = "hello@jesskennedyinteriors.com.au";
+  var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  var phoneRe = /^\+?[0-9\s()\-]{8,20}$/;
+
+  var fields = {
+    name:    {el:document.getElementById("fName"),    test:function(v){ return v.trim().length >= 2; }},
+    email:   {el:document.getElementById("fEmail"),   test:function(v){ return emailRe.test(v.trim()); }},
+    phone:   {el:document.getElementById("fPhone"),   test:function(v){ var d = v.replace(/\D/g,""); return phoneRe.test(v.trim()) && d.length >= 8 && d.length <= 15; }},
+    type:    {el:document.getElementById("fType"),    test:function(v){ return v !== ""; }},
+    details: {el:document.getElementById("fDetails"), test:function(v){ return v.trim().length >= 10; }}
+  };
+
+  function validateField(key){
+    var f = fields[key];
+    var ok = f.test(f.el.value);
+    var wrap = f.el.closest(".field");
+    wrap.classList.toggle("invalid", !ok);
+    f.el.setAttribute("aria-invalid", ok ? "false" : "true");
+    return ok;
+  }
+  Object.keys(fields).forEach(function(key){
+    var el = fields[key].el;
+    el.addEventListener("blur", function(){ if (el.value !== "") validateField(key); });
+    el.addEventListener("input", function(){ if (el.closest(".field").classList.contains("invalid")) validateField(key); });
+    el.addEventListener("change", function(){ if (el.closest(".field").classList.contains("invalid")) validateField(key); });
+  });
+
+  function escapeHtml(s){ return s.replace(/[&<>"']/g, function(c){ return {"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]; }); }
+
+  function showStatus(html, isError){
+    statusBox.innerHTML = html;
+    statusBox.classList.add("show");
+    statusBox.classList.toggle("error", !!isError);
+  }
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var firstInvalid = null;
+    Object.keys(fields).forEach(function(key){
+      if (!validateField(key) && !firstInvalid) firstInvalid = fields[key].el;
+    });
+    if (firstInvalid){
+      showStatus("<strong>Please check the highlighted fields.</strong>A few details are missing or need correcting before we can prepare your email.", true);
+      firstInvalid.focus();
+      return;
+    }
+
+    var name = fields.name.el.value.trim();
+    var email = fields.email.el.value.trim();
+    var phone = fields.phone.el.value.trim();
+    var type = fields.type.el.value;
+    var details = fields.details.el.value.trim();
+
+    var subject = "Website Enquiry: " + type + " – " + name;
+    var body =
+      "Hello Jess,\n\n" +
+      "I'd like to enquire about a design project.\n\n" +
+      "Full Name: " + name + "\n" +
+      "Email Address: " + email + "\n" +
+      "Phone Number: " + phone + "\n" +
+      "Project Type: " + type + "\n\n" +
+      "Project Details:\n" + details + "\n\n" +
+      "Sent via the Jess Kennedy Interiors website enquiry form.";
+
+    var mailto = "mailto:" + EMAIL_TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+
+    showStatus(
+      "<strong>Your email app should now be opening.</strong>" +
+      "We've prepared an email to " + EMAIL_TO + " with your enquiry details. <strong style=\"display:inline\">Your enquiry has not been sent yet</strong> — please review it and press send in your email app to complete it." +
+      "<div class=\"status-actions\">" +
+        "<a class=\"mini\" href=\"" + escapeHtml(mailto) + "\">Open email again</a>" +
+        "<button type=\"button\" class=\"mini\" id=\"copyEnquiry\">Copy enquiry text</button>" +
+        "<a class=\"mini\" href=\"tel:+61424364919\">Call instead</a>" +
+      "</div>" +
+      "<div style=\"margin-top:10px;font-size:.82rem\">No email app opened? Copy your enquiry and paste it into an email to " + EMAIL_TO + ", or contact us by phone or WhatsApp.</div>",
+      false
+    );
+
+    var copyBtn = document.getElementById("copyEnquiry");
+    copyBtn.addEventListener("click", function(){
+      var text = "To: " + EMAIL_TO + "\nSubject: " + subject + "\n\n" + body;
+      function done(){ copyBtn.textContent = "Copied ✓"; }
+      if (navigator.clipboard && window.isSecureContext){
+        navigator.clipboard.writeText(text).then(done, fallbackCopy);
+      } else { fallbackCopy(); }
+      function fallbackCopy(){
+        var ta = document.createElement("textarea");
+        ta.value = text; ta.setAttribute("readonly",""); ta.style.position="fixed"; ta.style.opacity="0";
+        document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); done(); } catch(err){ copyBtn.textContent = "Copy failed"; }
+        document.body.removeChild(ta);
+      }
+    });
+
+    window.location.href = mailto;
+  });
+})();
+</script>
+</body>
+</html>
